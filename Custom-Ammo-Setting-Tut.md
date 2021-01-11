@@ -28,10 +28,10 @@
 
 
 # **Case D - Custom ammo def and Magazine amount**
-ammo_{defName}/{Magazine amount}
+ammoDef_{defName}/{Magazine amount}
 
 `<weaponTags>`
-  `<li>ammo_Gold/999</li>`
+  `<li>ammoDef_Gold/999</li>`
 `</weaponTags>`
 
 
