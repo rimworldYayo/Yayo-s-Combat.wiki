@@ -2,7 +2,6 @@
 **You can manually configure ammo by adding weaponTag to the def xml of the weapon in the following way.**
 
 # **Case A - No ammunition system used**
-{ammo_none}
 
 `<weaponTags>`
   `<li>ammo_none</li>`
