@@ -3,6 +3,7 @@
 
 
 # **Type A - Custom ammo type**
+{AmmoTypeCode}
 
 `<weaponTags>`
   `<li>ammo_primitive</li>`
@@ -11,6 +12,7 @@
 
 
 # **Type B - Custom ammo type and Magazine amount**
+{AmmoTypeCode}/{Magazine amount}
 
 `<weaponTags>`
   `<li>ammo_primitive/999</li>`
