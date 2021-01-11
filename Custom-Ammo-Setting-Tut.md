@@ -1,5 +1,6 @@
 
 **You can manually configure ammo by adding weaponTag to the def xml of the weapon in the following way.**
+**This is only possible for ranged weapons.**
 
 # **Case A - No ammunition system used**
 
