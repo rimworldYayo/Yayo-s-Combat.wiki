@@ -1,2 +1,2 @@
-This is a tutorial page for compatible working for modders.
-Please select the menu on the right.
+**This is a tutorial page for the modder.**
+**Please select the menu on the right.**
