@@ -27,11 +27,20 @@
 
 
 
-# **Case D - Custom ammo def**
-ammoDef_{defName}/{Magazine amount}
+# **Case D - Custom ammo type and Magazine amount and Ammo consume per shot**
+{AmmoTypeCode}/{Magazine amount}/{Ammo consume per shot}
 
 `<weaponTags>`
-  `<li>ammoDef_Gold/999</li>`
+  `<li>ammo_primitive/999/5</li>`
+`</weaponTags>`
+
+
+
+# **Case E - Custom ammo def**
+ammoDef_{defName}/{Magazine amount}/{Ammo consume per shot}
+
+`<weaponTags>`
+  `<li>ammoDef_Gold/999/5</li>`
 `</weaponTags>`
 
 
