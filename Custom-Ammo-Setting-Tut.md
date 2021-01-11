@@ -10,6 +10,8 @@
 
 
 # **Case B - Custom ammo type**
+Note : Refer to the 'Basic AmmoType Code List'
+
 {AmmoTypeCode}
 
 `<weaponTags>`
