@@ -27,7 +27,7 @@
 
 
 
-# **Case D - Custom ammo def and Magazine amount**
+# **Case D - Custom ammo def**
 ammoDef_{defName}/{Magazine amount}
 
 `<weaponTags>`
