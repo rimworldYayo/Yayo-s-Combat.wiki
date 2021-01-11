@@ -26,6 +26,17 @@
 `</weaponTags>`
 
 
+
+# **Case D - Custom ammo def and Magazine amount**
+ammo_{defName}/{Magazine amount}
+
+`<weaponTags>`
+  `<li>ammo_Gold/999</li>`
+`</weaponTags>`
+
+
+
+
 # **AmmoTypeCode List**
 Note : _fire means Explosive ammo, _emp means Special ammo
 
