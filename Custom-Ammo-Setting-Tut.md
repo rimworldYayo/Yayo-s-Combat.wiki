@@ -47,7 +47,7 @@ ammoDef_{YourDefName}/{Magazine amount}/{Ammo consume per shot}
 
 
 
-# **Custom DEf Ammo Notes**
+# **Custom Def Ammo Notes**
 To make the custom ammo recipe disappear depending when the Yayo Combat ammo option Off
 Make sure to include 'yy_ammo' in the DefName of the RecipeDef that creates the ammo. (Example: yy_ammo_recipe_myAmmo)
 
