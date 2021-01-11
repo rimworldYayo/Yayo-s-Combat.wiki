@@ -46,7 +46,7 @@ ammoDef_{defName}/{Magazine amount}/{Ammo consume per shot}
 
 
 
-# **AmmoTypeCode List**
+# **Basic AmmoType Code List**
 Note : _fire means Explosive ammo, _emp means Special ammo
 
 - ammo_primitive
