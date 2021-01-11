@@ -37,7 +37,7 @@
 
 
 # **Case E - Custom ammo def**
-ammoDef_{defName}/{Magazine amount}/{Ammo consume per shot}
+ammoDef_{YourDefName}/{Magazine amount}/{Ammo consume per shot}
 
 `<weaponTags>`
   `<li>ammoDef_Gold/999/5</li>`
