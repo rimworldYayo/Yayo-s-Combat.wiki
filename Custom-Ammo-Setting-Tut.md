@@ -1,8 +1,16 @@
 
 **You can manually configure ammo by adding weaponTag to the def xml of the weapon in the following way.**
 
+# **Case A - No ammunition system used**
+{ammo_none}
 
-# **Type A - Custom ammo type**
+`<weaponTags>`
+  `<li>ammo_none</li>`
+`</weaponTags>`
+
+
+
+# **Case B - Custom ammo type**
 {AmmoTypeCode}
 
 `<weaponTags>`
@@ -11,7 +19,7 @@
 
 
 
-# **Type B - Custom ammo type and Magazine amount**
+# **Case C - Custom ammo type and Magazine amount**
 {AmmoTypeCode}/{Magazine amount}
 
 `<weaponTags>`
